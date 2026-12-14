@@ -159,6 +159,7 @@ This list was curated by [SubmitAITools.org](https://submitaitools.org/) – you
 - [Fitbod](https://fitbod.me/)
 - [Jefit](https://www.jefit.com/)
 - [Aaptiv](https://aaptiv.com/)
+- [Gymfuse](https://gymfuse.app/) - Automatically sync gym equipment (treadmill, rowing machine, stationary bike) workouts to Strava, Garmin Connect, Zwift, and Apple Health without manual exports
 
 ---
 
@@ -249,4 +250,3 @@ This list was curated by [SubmitAITools.org](https://submitaitools.org/) – you
 
 
  
-
