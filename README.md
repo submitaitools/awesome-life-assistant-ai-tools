@@ -231,6 +231,7 @@ This list was curated by [SubmitAITools.org](https://submitaitools.org/) – you
 - [Friday](https://friday.app/)
 - [Notion AI](https://www.notion.so/product/ai)
 - [Otter.ai](https://otter.ai/)
+- [ReMynd](https://remyndai.com/)
 
 ---
 
